@@ -48,6 +48,7 @@
     <Compile Include="DetallePagos.cs" />
     <Compile Include="DTO\ClienteDTO.cs" />
     <Compile Include="DTO\ContactoDTO.cs" />
+    <Compile Include="DTO\PrestamoDTO.cs" />
     <Compile Include="EstadoCivil.cs" />
     <Compile Include="EstadoPago.cs" />
     <Compile Include="EstadoPrestamo.cs" />
